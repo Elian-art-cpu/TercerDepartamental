@@ -12,6 +12,7 @@ public class Main {
     public static void main(String[] args) {
         mostrarEncabezado();
         configuraciondelsistema();
+        mostrarMenu();
 
 
     }
@@ -67,5 +68,27 @@ public class Main {
         }
 
 
+
+    }
+    public static void mostrarMenu() {
+        System.out.println("==================================================");
+        System.out.println("             SISTEMA DE CALIFICACIONES");
+        System.out.println("==================================================");
+        System.out.println("1. Capturar alumnos");
+
+        int numopcion = 2;
+        for (int j = 0; j < numMaterias; j++) {
+            System.out.println(numopcion + ". Capturar calificaciones de " + materias[j]);
+            numopcion++;
+        }
+
+        System.out.println(numopcion + ". Mostrar calificaciones");
+        numopcion++;
+        System.out.println(numopcion + ". Mostrar promedios por alumno");
+        numopcion++;
+        System.out.println(numopcion + ". Ordenar alumnos por promedio");
+        numopcion++;
+        System.out.println(numopcion + ". Salir");
+        System.out.println("==================================================");
     }
 }
